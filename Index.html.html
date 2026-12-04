@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blumen</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;font-family:Georgia,"Times New Roman",serif;color:#3b2a33;
+       background:linear-gradient(180deg,#fdf3ee 0%,#fbe4e6 55%,#f3d6de 100%);overflow-x:hidden}
+  main{max-width:900px;margin:0 auto;padding:70px 24px 40px;text-align:center;position:relative;z-index:2}
+  .small{font-family:system-ui,-apple-system,sans-serif;font-size:13px;letter-spacing:.25em;text-transform:uppercase;color:#a0566e}
+  h1{font-size:clamp(54px,13vw,120px);font-weight:400;font-style:italic;margin:14px 0 10px;line-height:1;animation:up 1.2s ease both}
+  p{font-size:20px;line-height:1.6;max-width:520px;margin:0 auto;color:#6b4a58;animation:up 1.2s .3s ease both}
+  @keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+  .garden{display:flex;justify-content:center;align-items:flex-end;gap:clamp(10px,4vw,40px);margin-top:50px;height:300px}
+  .flower{transform-origin:50% 100%;animation:sway 4s ease-in-out infinite}
+  .flower:nth-child(2){animation-delay:-1s}.flower:nth-child(3){animation-delay:-2s}.flower:nth-child(4){animation-delay:-3s}.flower:nth-child(5){animation-delay:-1.5s}
+  @keyframes sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+  .petal{position:fixed;top:-30px;width:14px;height:10px;border-radius:60% 0 60% 0;background:#f2a7b8;opacity:.8;z-index:1;animation:fall linear infinite}
+  @keyframes fall{to{transform:translate(80px,110vh) rotate(540deg)}}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:50px}
+  .card{background:rgba(255,255,255,.65);border-radius:22px;padding:24px;font-family:system-ui,-apple-system,sans-serif;text-align:left}
+  .card b{display:block;font-family:Georgia,serif;font-style:italic;font-weight:400;font-size:26px;margin-bottom:6px;color:#a0566e}
+  .card span{font-size:15px;line-height:1.5;color:#6b4a58}
+  footer{font-family:system-ui,-apple-system,sans-serif;font-size:13px;color:#a0566e;margin-top:50px}
+  @media (prefers-reduced-motion:reduce){*{animation:none !important}}
+</style>
+</head>
+<body>
+  <div class="petal" style="left:8%;animation-duration:11s;animation-delay:-2s"></div>
+  <div class="petal" style="left:22%;animation-duration:14s;animation-delay:-7s;background:#f7c8a8"></div>
+  <div class="petal" style="left:41%;animation-duration:12s;animation-delay:-4s"></div>
+  <div class="petal" style="left:63%;animation-duration:15s;animation-delay:-9s;background:#e9b6d8"></div>
+  <div class="petal" style="left:80%;animation-duration:10s;animation-delay:-1s"></div>
+  <div class="petal" style="left:93%;animation-duration:13s;animation-delay:-6s;background:#f7c8a8"></div>
+
+  <main>
+    <div class="small">Ein kleiner Garten im Netz</div>
+    <h1>Blumen</h1>
+    <p>Sie blühen, ohne jemanden zu fragen. Schön, dass du hier vorbeischaust.</p>
+
+    <div class="garden" aria-hidden="true">
+      <svg class="flower" width="70" height="230" viewBox="0 0 70 230"><path d="M35 230 V80" stroke="#6a9a5b" stroke-width="4"/><path d="M35 170 q-25 -10 -28 -35 q22 8 28 30" fill="#7fb06c"/><g transform="translate(35 60)"><circle r="16" cy="-18" fill="#f4a3b5"/><circle r="16" cy="18" fill="#f4a3b5"/><circle r="16" cx="-18" fill="#f4a3b5"/><circle r="16" cx="18" fill="#f4a3b5"/><circle r="11" fill="#f6c453"/></g></svg>
+      <svg class="flower" width="70" height="280" viewBox="0 0 70 280"><path d="M35 280 V70" stroke="#6a9a5b" stroke-width="4"/><path d="M35 200 q25 -10 28 -35 q-22 8 -28 30" fill="#7fb06c"/><g transform="translate(35 52)"><ellipse rx="10" ry="22" cy="-20" fill="#f7c8a8"/><ellipse rx="10" ry="22" cy="20" fill="#f7c8a8"/><ellipse rx="22" ry="10" cx="-20" fill="#f7c8a8"/><ellipse rx="22" ry="10" cx="20" fill="#f7c8a8"/><circle r="10" fill="#c4704f"/></g></svg>
+      <svg class="flower" width="80" height="250" viewBox="0 0 80 250"><path d="M40 250 V75" stroke="#6a9a5b" stroke-width="4"/><path d="M40 180 q-25 -10 -28 -35 q22 8 28 30" fill="#7fb06c"/><g transform="translate(40 55)"><circle r="20" cy="-20" fill="#e9b6d8"/><circle r="20" cx="19" cy="-6" fill="#e9b6d8"/><circle r="20" cx="12" cy="16" fill="#e9b6d8"/><circle r="20" cx="-12" cy="16" fill="#e9b6d8"/><circle r="20" cx="-19" cy="-6" fill="#e9b6d8"/><circle r="12" fill="#fff1c9"/></g></svg>
+      <svg class="flower" width="70" height="210" viewBox="0 0 70 210"><path d="M35 210 V70" stroke="#6a9a5b" stroke-width="4"/><path d="M35 150 q25 -10 28 -35 q-22 8 -28 30" fill="#7fb06c"/><g transform="translate(35 52)"><circle r="16" cy="-18" fill="#f6c453"/><circle r="16" cy="18" fill="#f6c453"/><circle r="16" cx="-18" fill="#f6c453"/><circle r="16" cx="18" fill="#f6c453"/><circle r="11" fill="#8a5a3b"/></g></svg>
+      <svg class="flower" width="70" height="260" viewBox="0 0 70 260"><path d="M35 260 V75" stroke="#6a9a5b" stroke-width="4"/><path d="M35 190 q-25 -10 -28 -35 q22 8 28 30" fill="#7fb06c"/><g transform="translate(35 55)"><ellipse rx="10" ry="22" cy="-20" fill="#f4a3b5"/><ellipse rx="10" ry="22" cy="20" fill="#f4a3b5"/><ellipse rx="22" ry="10" cx="-20" fill="#f4a3b5"/><ellipse rx="22" ry="10" cx="20" fill="#f4a3b5"/><circle r="10" fill="#f6c453"/></g></svg>
+    </div>
+
+    <div class="cards">
+      <div class="card"><b>Rosen</b><span>Der Klassiker für alle, die etwas sagen wollen, ohne viel zu reden.</span></div>
+      <div class="card"><b>Tulpen</b><span>Bunte Frühlingsboten, die nach dem Winter alles wieder hell machen.</span></div>
+      <div class="card"><b>Sonnenblumen</b><span>Drehen sich zur Sonne und bringen gute Laune in jeden Raum.</span></div>
+    </div>
+
+    <footer>Eine kleine Testseite · mit Liebe gepflanzt</footer>
+  </main>
+</body>
+</html>
